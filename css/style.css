@@ -1,0 +1,107 @@
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  background:linear-gradient(180deg,#0d1117,#02040a);
+  color:white;
+  font-family:Segoe UI,Arial;
+}
+
+/* TOPO */
+.top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:15px 25px;
+  background:#0b1220;
+  box-shadow:0 2px 10px rgba(0,0,0,.6);
+}
+
+.logo{
+  font-size:26px;
+  font-weight:700;
+  color:gold;
+}
+.logo span{color:#4da3ff}
+
+nav a{
+  color:white;
+  margin-left:14px;
+  text-decoration:none;
+  font-weight:500;
+}
+nav a:hover{color:gold}
+
+/* LOGIN */
+.auth-wrap{
+  min-height:50vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+.auth-box{
+  width:100%;
+  max-width:150px;
+  background:#0b1220;
+  padding:28px;
+  border-radius:14px;
+  box-shadow:0 12px 40px rgba(0,0,0,.8);
+}
+
+.auth-box h2{
+  text-align:center;
+  margin:0 0 18px;
+  color:gold;
+}
+
+.auth-box input{
+  width:60%;
+  padding:10px;
+  margin:10px 0;
+  border-radius:8px;
+  border:none;
+  outline:none;
+}
+
+.auth-box button{
+  width:100%;
+  padding:12px;
+  margin-top:12px;
+  border:none;
+  border-radius:8px;
+  background:linear-gradient(45deg,gold,#4da3ff);
+  font-weight:700;
+  cursor:pointer;
+}
+
+/* DASHBOARD */
+.dashboard{
+  padding:30px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:20px;
+}
+
+.box{
+  background:#0b1220;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 5px 20px rgba(0,0,0,.6);
+}
+
+.box a{
+  display:block;
+  margin-top:10px;
+  background:#4da3ff;
+  padding:8px;
+  text-align:center;
+  border-radius:8px;
+  color:black;
+  text-decoration:none;
+  font-weight:600;
+}

@@ -1,0 +1,4 @@
+admin|Notebook Gamer|3500|Notebook top|demo1.jpg|1|1
+admin|Iphone 13 Pro|4200|Celular premium|demo2.jpg|1|1
+admin|Headset RGB|350|Som gamer|demo3.jpg|0|1kodachi1|teste|245|descrricao|demo2.jpg|0|1
+kodachi1|teste|392|testei 12345|1769722261_1_posting-topics-and-replies.png,1769722261_2_R.png,|praia grande sao paulo|celular|1
